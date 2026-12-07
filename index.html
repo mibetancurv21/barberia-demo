@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navaja y Estilo | Barbería en Manizales</title>
+<meta name="description" content="Barbería en Manizales. Mira servicios y precios y reserva por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#17191c;--card:#22252a;--line:#3a3e44;--text:#f1ece2;--muted:#c9c4b8;--accent:#c9a35b;--paper:#f1ece2;--paper-accent:#7a5a1c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Barlow',system-ui,sans-serif}
+a{color:inherit}
+h1,h2,.display{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;margin:0}
+h2{font-size:52px;line-height:1}
+.pole{height:8px;background:repeating-linear-gradient(45deg,#8a2b2b 0 14px,#f1ece2 14px 28px,#2b4a7a 28px 42px)}
+.wrap{max-width:1120px;margin:0 auto;padding:80px 24px}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;letter-spacing:3px;text-transform:uppercase;color:var(--accent)}
+.head{display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
+header{max-width:1120px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.logo{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;letter-spacing:2px;text-transform:uppercase}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:500}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--accent);color:#17191c;font-weight:600;font-size:18px;text-decoration:none;border-radius:4px}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{max-width:1120px;margin:0 auto;padding:48px 24px 88px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:84px;line-height:.95;text-wrap:balance}
+.hero p{margin:0;font-size:20px;line-height:1.5;color:var(--muted);max-width:520px}
+.cta-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.cta-row .link{font-weight:500;font-size:18px;min-height:44px;display:inline-flex;align-items:center}
+.book{flex:1 1 380px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:24px}
+.book h2{font-size:30px;letter-spacing:1px}
+.step{display:flex;flex-direction:column;gap:12px}
+.label{font-size:15px;font-weight:600;color:#a9a59b;text-transform:uppercase;letter-spacing:1px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{min-height:44px;padding:0 16px;border-radius:4px;font:500 16px 'Barlow',sans-serif;background:transparent;color:var(--text);border:1px solid #5a5e65;cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--accent);color:#17191c;border-color:var(--accent)}
+.summary{font-size:17px;line-height:1.4}
+.paper{background:var(--paper);color:#17191c}
+.paper .eyebrow{color:var(--paper-accent)}
+.row{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;padding:22px 0;border-top:1px solid #c9c0ae}
+.row .info{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.row .name{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;text-transform:uppercase}
+.row .desc{font-size:17px;line-height:1.4;color:#4a4740}
+.row .price{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:34px;font-variant-numeric:tabular-nums}
+.note{font-size:15px;color:#4a4740;margin-top:16px}
+.cards{display:flex;flex-wrap:wrap;gap:24px}
+.card{flex:1 1 280px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.avatar{width:72px;height:72px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:34px;color:var(--accent)}
+.card .n{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;text-transform:uppercase}
+.card .r{font-size:17px;line-height:1.4;color:var(--muted)}
+.gal-bg{background:#1d2024}
+.gallery{display:flex;flex-wrap:wrap;gap:16px}
+.tile{flex:1 1 320px;min-height:240px;background:repeating-linear-gradient(135deg,#22252a 0 16px,#272b30 16px 32px);border:1px solid var(--line);border-radius:8px;display:flex;align-items:flex-end;padding:16px;font-size:15px;color:#a9a59b}
+.cols{display:flex;flex-wrap:wrap;gap:48px}
+.col{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:19px}
+.hours div:last-child{border-bottom:1px solid var(--line)}
+.col p{margin:0;font-size:19px;line-height:1.5;color:var(--muted)}
+footer{border-top:1px solid var(--line)}
+footer .in{max-width:1120px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:15px;color:#a9a59b}
+@media (max-width:600px){.hero h1{font-size:56px}h2{font-size:40px}.wrap{padding:56px 24px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<header>
+  <div class="logo">Navaja <span>&amp;</span> Estilo</div>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#barberos">Barberos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#ubicacion">Ubicación</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">Barbería en Manizales</div>
+    <h1>Tu corte, a la hora que tú eliges.</h1>
+    <p>Cortes clásicos, barba y perfilado con barberos que saben lo que hacen. Elige tu servicio, toca el botón y tu reserva llega directo a nuestro WhatsApp.</p>
+    <div class="cta-row">
+      <a class="btn wa" href="#">Reservar por WhatsApp</a>
+      <a class="link" href="#servicios">Ver servicios y precios</a>
+    </div>
+  </div>
+  <div class="book">
+    <h2>Reserva en 3 toques</h2>
+    <div class="step"><div class="label">1. Servicio</div><div class="pills" id="services"></div></div>
+    <div class="step"><div class="label">2. Barbero</div><div class="pills" id="barbers"></div></div>
+    <div class="step">
+      <div class="label">3. Enviar</div>
+      <div class="summary" id="summary" aria-live="polite"></div>
+      <a class="btn wa" href="#">Confirmar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="paper">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Servicios</div><h2>Lo que hacemos</h2></div>
+    <div id="price-list"></div>
+    <div class="note">Precios de ejemplo en pesos colombianos. Se cambian por los de tu barbería.</div>
+  </div>
+</section>
+
+<section id="barberos" class="wrap">
+  <div class="head"><div class="eyebrow">El equipo</div><h2>Nuestros barberos</h2></div>
+  <div class="cards" id="team"></div>
+</section>
+
+<section id="galeria" class="gal-bg">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Galería</div><h2>Trabajos recientes</h2></div>
+    <div class="gallery">
+      <div class="tile">Foto: corte clásico</div>
+      <div class="tile">Foto: barba perfilada</div>
+      <div class="tile">Foto: degradado</div>
+      <div class="tile">Foto: corte niño</div>
+      <div class="tile">Foto: el local</div>
+      <div class="tile">Foto: cejas y detalles</div>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" class="wrap">
+  <div class="cols">
+    <div class="col">
+      <div class="eyebrow">Horarios</div>
+      <h2>Cuándo vernos</h2>
+      <div class="hours">
+        <div><span>Lunes a viernes</span><span>9:00 a. m. a 8:00 p. m.</span></div>
+        <div><span>Sábados</span><span>9:00 a. m. a 7:00 p. m.</span></div>
+        <div><span>Domingos y festivos</span><span>10:00 a. m. a 3:00 p. m.</span></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="eyebrow">Ubicación</div>
+      <h2>Cómo llegar</h2>
+      <p>[Dirección de la barbería], Manizales, Caldas.<br>Escríbenos por WhatsApp y te enviamos la ubicación exacta.</p>
+      <a class="btn wa" href="#" style="align-self:flex-start">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <div>Navaja &amp; Estilo · Manizales, Colombia</div>
+    <div>Sitio de demostración con nombre, precios y datos de ejemplo.</div>
+  </div>
+</footer>
+
+<script>
+// Para cada cliente nuevo, cambia solo este bloque.
+var CONFIG = {
+  whatsapp: '573022031724',
+  services: [
+    { name: 'Corte clásico', price: '$25.000', desc: 'Tijera y máquina, lavado y peinado final.' },
+    { name: 'Corte + barba', price: '$40.000', desc: 'Corte completo, barba perfilada con navaja y toalla caliente.' },
+    { name: 'Barba y perfilado', price: '$20.000', desc: 'Recorte, perfilado con navaja y aceite para la barba.' },
+    { name: 'Corte niño', price: '$20.000', desc: 'Para menores de 12 años, con paciencia incluida.' },
+    { name: 'Cejas y detalles', price: '$10.000', desc: 'Cejas, patillas y líneas para dejar todo definido.' }
+  ],
+  barbers: [
+    { name: 'Barbero 1', initial: 'B1', role: 'Cortes clásicos y degradados. [Años de experiencia]' },
+    { name: 'Barbero 2', initial: 'B2', role: 'Barba, navaja y perfilado. [Años de experiencia]' },
+    { name: 'Barbero 3', initial: 'B3', role: 'Diseños, cejas y corte niño. [Años de experiencia]' }
+  ]
+};
+
+var state = { service: CONFIG.services[1].name, barber: 'Sin preferencia' };
+var barberOptions = ['Sin preferencia'].concat(CONFIG.barbers.map(function (b) { return b.name; }));
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+function pills(containerId, options, key) {
+  var box = document.getElementById(containerId);
+  box.innerHTML = '';
+  options.forEach(function (name) {
+    var b = el('button', 'pill', name);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', state[key] === name ? 'true' : 'false');
+    b.addEventListener('click', function () { state[key] = name; update(); });
+    box.appendChild(b);
+  });
+}
+
+function message() {
+  var who = state.barber === 'Sin preferencia' ? 'con el barbero disponible' : 'con ' + state.barber;
+  return { who: who, text: 'Hola, quiero reservar ' + state.service + ' ' + who + '. ¿Qué horarios tienen disponibles?' };
+}
+
+function update() {
+  pills('services', CONFIG.services.map(function (s) { return s.name; }), 'service');
+  pills('barbers', barberOptions, 'barber');
+  var m = message();
+  document.getElementById('summary').textContent = state.service + ' ' + m.who + '.';
+  var href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(m.text);
+  document.querySelectorAll('a.wa').forEach(function (a) { a.href = href; a.target = '_blank'; a.rel = 'noopener'; });
+}
+
+(function build() {
+  var list = document.getElementById('price-list');
+  CONFIG.services.forEach(function (s) {
+    var row = el('div', 'row');
+    var info = el('div', 'info');
+    info.appendChild(el('div', 'name', s.name));
+    info.appendChild(el('div', 'desc', s.desc));
+    row.appendChild(info);
+    row.appendChild(el('div', 'price', s.price));
+    list.appendChild(row);
+  });
+  var team = document.getElementById('team');
+  CONFIG.barbers.forEach(function (b) {
+    var c = el('div', 'card');
+    c.appendChild(el('div', 'avatar', b.initial));
+    c.appendChild(el('div', 'n', b.name));
+    c.appendChild(el('div', 'r', b.role));
+    team.appendChild(c);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
